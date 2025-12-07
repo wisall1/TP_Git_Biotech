@@ -1,0 +1,6 @@
+>
+Git est un outil de gestion de versions permettant de suivre et enregistrer les modifications d’un projet en toute sécurité. 
+Il facilite le travail en équipe et évite la perte de fichiers. Dans ce TP,
+j’ai appris à créer un dépôt GitHub, le cloner dans Google Colab, ajouter un fichier, faire un commit et le pousser en ligne. 
+Mon idée de projet consiste à développer un petit programme de gestion et d’analyse de données de laboratoire en biotechnologie.
+Git me permettra de suivre l’évolution du projet et de collaborer plus facilement avec d’autres étudiants.
